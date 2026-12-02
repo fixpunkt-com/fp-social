@@ -11,6 +11,8 @@ class LinkedIn extends Account
 {
     /** @var string  */
     public const DESCRIPTION = 'LinkedIn';
+    /** @var string Beschreibung fuer das Backend */
+    public const DESCRIPTION_BE = self::DESCRIPTION;
     public const ICON = 'fa-linkedin';
     /** @var string  */
     public const PARTIAL_FOLDER = 'Fixpunkt_' . self::DESCRIPTION;
@@ -40,7 +42,7 @@ class LinkedIn extends Account
     {
         $data = parent::getRawData($uid);
 
-        $label = self::DESCRIPTION . ': @' . $data['label'] . ' (' . $data['channel'] . ')';
+        $label = self::DESCRIPTION_BE . ': @' . $data['label'] . ' (' . $data['channel'] . ')';
         switch ($data['li_mode']) {
             case 'shares':
                 $label .= ' - Nur Shares';

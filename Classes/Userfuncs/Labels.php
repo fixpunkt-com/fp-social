@@ -43,7 +43,7 @@ class Labels
 
             if ($networkClass) {
                 $class = '\\' . $networkClass;
-                $parameters['title'] = $class::DESCRIPTION . ': ' . $postData['id'];
+                $parameters['title'] = $class::DESCRIPTION_BE . ': ' . $postData['id'];
             } else {
                 $parameters['title'] = 'Post nicht gefunden';
             }

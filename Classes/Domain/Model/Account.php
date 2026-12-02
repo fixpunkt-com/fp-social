@@ -284,6 +284,14 @@ abstract class Account extends AbstractEntity
     {
         return static::class::DESCRIPTION;
     }
+
+    /**
+     * Beschreibung fuer das Backend, z.B. "Instagram (Direktanmeldung)".
+     */
+    public static function getDescriptionBe(): string
+    {
+        return static::class::DESCRIPTION_BE;
+    }
     public static function getIcon(): string
     {
         return static::class::ICON;

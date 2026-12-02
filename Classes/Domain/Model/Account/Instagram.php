@@ -10,6 +10,8 @@ use TYPO3\CMS\Extbase\Utility\LocalizationUtility;
 class Instagram extends Account
 {
     public const DESCRIPTION = 'Instagram';
+    /** @var string Beschreibung fuer das Backend */
+    public const DESCRIPTION_BE = self::DESCRIPTION;
     public const ICON = 'fa-instagram';
     public const PARTIAL_FOLDER = 'Fixpunkt_' . self::DESCRIPTION;
 
@@ -90,13 +92,13 @@ class Instagram extends Account
     {
         $data = parent::getRawData($uid);
         if ($data['in_mode'] == 'profile') {
-            return self::DESCRIPTION . ': @' . $data['label'] . ' (' . $data['channel'] . ')';
+            return self::DESCRIPTION_BE . ': @' . $data['label'] . ' (' . $data['channel'] . ')';
         }
         $mode = LocalizationUtility::translate(
             'tx_fpsocial_domain_model_account.in_hashtag_mode.' . $data['in_hashtag_mode'],
             'FpSocial'
         );
-        return self::DESCRIPTION . ': #' . $data['in_hashtag'] . ' (' . $mode . ') durch @' . $data['label'] . ' (' . $data['channel'] . ')';
+        return self::DESCRIPTION_BE . ': #' . $data['in_hashtag'] . ' (' . $mode . ') durch @' . $data['label'] . ' (' . $data['channel'] . ')';
 
     }
 

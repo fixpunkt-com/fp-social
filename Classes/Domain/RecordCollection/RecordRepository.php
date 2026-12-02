@@ -68,7 +68,7 @@ class RecordRepository implements RecordRepositoryInterface
             $class = '\\' . $data['network'];
             if (class_exists($class)) {
                 $items[] = [
-                    'label' => $class::DESCRIPTION . ': ' . $data['id'],
+                    'label' => $class::DESCRIPTION_BE . ': ' . $data['id'],
                     'value' => 'tx_fpsocial_domain_model_postlink:' . $data['uid'],
                 ];
             }

@@ -228,7 +228,7 @@ class AjaxController
                 'networkKey' => $account -> getNetworkKey(),
                 'networkName' => $account -> getNetworkName(),
                 'accountClass' => $accountClass,
-                'accountLabel' => $accountClass::DESCRIPTION,
+                'accountLabel' => $accountClass::DESCRIPTION_BE,
                 'displayName' => $account -> getDisplayName(),
                 'username' => $account -> getUsername(),
                 'expired' => $account -> getExpired(),

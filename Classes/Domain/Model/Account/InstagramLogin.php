@@ -16,11 +16,13 @@ use Fixpunkt\FpSocial\Domain\Model\Account;
 class InstagramLogin extends Account
 {
     /** @var string  */
-    public const DESCRIPTION = 'Instagram (Direktanmeldung)';
+    public const DESCRIPTION = 'Instagram';
+    /** @var string Beschreibung fuer das Backend */
+    public const DESCRIPTION_BE = 'Instagram (Direktanmeldung)';
     public const ICON = 'fa-instagram';
     /**
-     * Nicht aus DESCRIPTION abgeleitet wie bei den uebrigen Netzwerken: der Anzeigename
-     * enthaelt Leerzeichen und Klammern und taugt damit nicht als Ordnername.
+     * Nicht aus DESCRIPTION abgeleitet wie bei den uebrigen Netzwerken: sonst wuerde der Ordner
+     * mit dem von Instagram (Fixpunkt_Instagram) kollidieren.
      * @var string
      */
     public const PARTIAL_FOLDER = 'Fixpunkt_InstagramLogin';
@@ -46,7 +48,7 @@ class InstagramLogin extends Account
     public static function getTCALabelAccount(int $uid): string
     {
         $data = parent::getRawData($uid);
-        return self::DESCRIPTION . ': @' . $data['label'] . ' (' . $data['channel'] . ')';
+        return self::DESCRIPTION_BE . ': @' . $data['label'] . ' (' . $data['channel'] . ')';
     }
 
     public function getChannelLink(): string

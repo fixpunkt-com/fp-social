@@ -11,6 +11,8 @@ use League\Uri\Uri;
 class Facebook extends Account
 {
     public const DESCRIPTION = 'Facebook';
+    /** @var string Beschreibung fuer das Backend */
+    public const DESCRIPTION_BE = self::DESCRIPTION;
     public const ICON = 'fa-facebook-f';
     public const PARTIAL_FOLDER = 'Fixpunkt_' . self::DESCRIPTION;
 
@@ -51,7 +53,7 @@ class Facebook extends Account
     public static function getTCALabelAccount(int $uid): string
     {
         $data = parent::getRawData($uid);
-        return self::DESCRIPTION . ': @' . $data['label'] . ' (' . $data['channel'] . ')';
+        return self::DESCRIPTION_BE . ': @' . $data['label'] . ' (' . $data['channel'] . ')';
     }
 
     public function getChannelLink(): string

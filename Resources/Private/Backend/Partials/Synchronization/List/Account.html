@@ -2,7 +2,7 @@
 {namespace core = TYPO3\CMS\Core\ViewHelpers}
 <tr>
     <f:form action="update" object="{account}" objectName="account">
-        <td>{account.description}</td>
+        <td>{account.descriptionBe}</td>
         <td style="line-height: 1.2em;">
             <f:render partial="Networks/{account.partialFolder}/Mode" arguments="{account : account}" />
         </td>

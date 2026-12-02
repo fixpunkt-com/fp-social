@@ -9,7 +9,7 @@
         <div class="clearfix" style="margin: -10px;">
             <f:for each="{accounts}" as="account">
                 <div class="well well-sm" style="float: left; margin: 10px;">
-                    <f:form.checkbox name="search[accounts]" multiple="true" value="{account.uid}" checked="{fp:inArray(array : search.accounts, value : account.uid)}" /> {account.description}<br>
+                    <f:form.checkbox name="search[accounts]" multiple="true" value="{account.uid}" checked="{fp:inArray(array : search.accounts, value : account.uid)}" /> {account.descriptionBe}<br>
                     <f:render partial="Networks/{account.partialFolder}/Mode" arguments="{account : account}" />
                 </div>
             </f:for>

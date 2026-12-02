@@ -56,7 +56,7 @@ $tca = [
 		    --palette--;LLL:EXT:fp_social/Resources/Private/Language/locallang.xlf:tx_fpsocial_domain_model_account.palettes.synchronization;synchronization,
 		    posts
 		    ',
-            'label' => Account\Facebook::DESCRIPTION,
+            'label' => Account\Facebook::DESCRIPTION_BE,
         ],
         Account\Instagram::class => [
             'showitem' => '
@@ -65,7 +65,7 @@ $tca = [
 		    --palette--;LLL:EXT:fp_social/Resources/Private/Language/locallang.xlf:tx_fpsocial_domain_model_account.palettes.synchronization;synchronization,
 		    posts
 		    ',
-            'label' => Account\Instagram::DESCRIPTION,
+            'label' => Account\Instagram::DESCRIPTION_BE,
         ],
         Account\InstagramLogin::class => [
             'showitem' => '
@@ -74,7 +74,7 @@ $tca = [
 		    --palette--;LLL:EXT:fp_social/Resources/Private/Language/locallang.xlf:tx_fpsocial_domain_model_account.palettes.synchronization;synchronization,
 		    posts
 		    ',
-            'label' => Account\InstagramLogin::DESCRIPTION,
+            'label' => Account\InstagramLogin::DESCRIPTION_BE,
         ],
         Account\Wordpress::class => [
             'showitem' => '
@@ -83,7 +83,7 @@ $tca = [
 		    --palette--;LLL:EXT:fp_social/Resources/Private/Language/locallang.xlf:tx_fpsocial_domain_model_account.palettes.synchronization;synchronization,
 		    posts
 		    ',
-            'label' => Account\Wordpress::DESCRIPTION,
+            'label' => Account\Wordpress::DESCRIPTION_BE,
         ],
         Account\Youtube::class => [
             'showitem' => '
@@ -92,7 +92,7 @@ $tca = [
 		    --palette--;LLL:EXT:fp_social/Resources/Private/Language/locallang.xlf:tx_fpsocial_domain_model_account.palettes.synchronization;synchronization,
 		    posts
 		    ',
-            'label' => Account\Youtube::DESCRIPTION,
+            'label' => Account\Youtube::DESCRIPTION_BE,
         ],
         Account\LinkedIn::class => [
             'showitem' => '
@@ -101,7 +101,7 @@ $tca = [
 		    --palette--;LLL:EXT:fp_social/Resources/Private/Language/locallang.xlf:tx_fpsocial_domain_model_account.palettes.synchronization;synchronization,
 		    posts
 		    ',
-            'label' => Account\LinkedIn::DESCRIPTION,
+            'label' => Account\LinkedIn::DESCRIPTION_BE,
         ],
         Account\Bluesky::class => [
             'showitem' => '
@@ -110,7 +110,7 @@ $tca = [
 		    --palette--;LLL:EXT:fp_social/Resources/Private/Language/locallang.xlf:tx_fpsocial_domain_model_account.palettes.synchronization;synchronization,
 		    posts
 		    ',
-            'label' => Account\Bluesky::DESCRIPTION,
+            'label' => Account\Bluesky::DESCRIPTION_BE,
         ],
     ],
     'columns' => [
@@ -131,7 +131,7 @@ $tca = [
                         'value' => Account\Instagram::class,
                     ],
                     [
-                        'label' => Account\InstagramLogin::DESCRIPTION,
+                        'label' => Account\InstagramLogin::DESCRIPTION_BE,
                         'value' => Account\InstagramLogin::class,
                     ],
                     [

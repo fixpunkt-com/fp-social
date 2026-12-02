@@ -11,6 +11,8 @@ class Wordpress extends Account
 {
     /** @var string  */
     public const DESCRIPTION = 'Wordpress';
+    /** @var string Beschreibung fuer das Backend */
+    public const DESCRIPTION_BE = self::DESCRIPTION;
     public const ICON = 'fa-wordpress';
     /** @var string  */
     public const PARTIAL_FOLDER = 'Fixpunkt_' . self::DESCRIPTION;
@@ -100,7 +102,7 @@ class Wordpress extends Account
         $accessData = BackendUtility::getRecord('tx_fpsocial_domain_model_access', $data['access']);
 
         if ($accessData) {
-            $return = self::DESCRIPTION . ': ' . $data['wp_url'];
+            $return = self::DESCRIPTION_BE . ': ' . $data['wp_url'];
             if ($data['wp_mode'] == 'tag') {
                 return $return . ' - Tag: ' . $data['wp_tag'];
             }

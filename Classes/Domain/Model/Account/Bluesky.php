@@ -10,6 +10,8 @@ class Bluesky extends Account
 {
     /** @var string  */
     public const DESCRIPTION = 'Bluesky';
+    /** @var string Beschreibung fuer das Backend */
+    public const DESCRIPTION_BE = self::DESCRIPTION;
     public const ICON = 'fa-bluesky';
     /** @var string  */
     public const PARTIAL_FOLDER = 'Fixpunkt_' . self::DESCRIPTION;
@@ -34,7 +36,7 @@ class Bluesky extends Account
     public static function getTCALabelAccount(int $uid): string
     {
         $data = parent::getRawData($uid);
-        return self::DESCRIPTION . ': ' . $data['channel'];
+        return self::DESCRIPTION_BE . ': ' . $data['channel'];
     }
 
     public function getChannelLink(): string
